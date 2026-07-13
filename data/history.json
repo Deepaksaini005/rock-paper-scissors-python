@@ -1,0 +1,62 @@
+[
+    {
+        "date": "13-07-2026 10:24:43",
+        "player": "Paper",
+        "computer": "Rock",
+        "result": "Player"
+    },
+    {
+        "date": "13-07-2026 10:24:50",
+        "player": "Scissors",
+        "computer": "Scissors",
+        "result": "Draw"
+    },
+    {
+        "date": "13-07-2026 10:24:56",
+        "player": "Rock",
+        "computer": "Rock",
+        "result": "Draw"
+    },
+    {
+        "date": "13-07-2026 10:25:07",
+        "player": "Scissors",
+        "computer": "Paper",
+        "result": "Player"
+    },
+    {
+        "date": "13-07-2026 10:25:16",
+        "player": "Rock",
+        "computer": "Scissors",
+        "result": "Player"
+    },
+    {
+        "date": "13-07-2026 10:28:28",
+        "player": "Rock",
+        "computer": "Scissors",
+        "result": "Player"
+    },
+    {
+        "date": "13-07-2026 10:28:32",
+        "player": "Rock",
+        "computer": "Rock",
+        "result": "Draw"
+    },
+    {
+        "date": "13-07-2026 10:28:36",
+        "player": "Paper",
+        "computer": "Scissors",
+        "result": "Computer"
+    },
+    {
+        "date": "13-07-2026 10:28:39",
+        "player": "Scissors",
+        "computer": "Scissors",
+        "result": "Draw"
+    },
+    {
+        "date": "13-07-2026 10:28:43",
+        "player": "Paper",
+        "computer": "Scissors",
+        "result": "Computer"
+    }
+]

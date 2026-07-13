@@ -1,0 +1,119 @@
+# 🎮 Rock Paper Scissors Ultimate
+
+A feature-rich **Rock Paper Scissors** game built using **Python**. This project offers an interactive command-line experience with multiple game modes, colorful terminal output, persistent statistics, and match history stored in JSON files. It is designed to demonstrate core Python programming concepts such as functions, modules, file handling, and clean project organization.
+
+---
+
+## ✨ Features
+
+* 🎮 Player vs Computer gameplay
+* 🏆 Best of 3 and Best of 5 game modes
+* 📊 Persistent statistics (Wins, Losses, Win Rate)
+* 📜 Match history with date and time
+* 💾 JSON-based data storage
+* 🎨 Colorful terminal interface using Colorama
+* ✅ Input validation for a smooth user experience
+* 📁 Modular project structure
+
+---
+
+## 🛠️ Technologies Used
+
+* Python 3
+* Colorama
+* JSON
+* Random
+* Datetime
+
+---
+
+## 📂 Project Structure
+
+```text
+RockPaperScissors/
+│── main.py
+│── game.py
+│── stats.py
+│── history.py
+│── utils.py
+│── requirements.txt
+│── data/
+│   ├── stats.json
+│   └── history.json
+```
+
+---
+
+## 🚀 Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/your-username/rock-paper-scissors-python.git
+```
+
+2. Navigate to the project folder:
+
+```bash
+cd rock-paper-scissors-python
+```
+
+3. Install the required dependency:
+
+```bash
+pip install -r requirements.txt
+```
+
+4. Run the project:
+
+```bash
+python main.py
+```
+
+---
+
+## 🎯 How to Play
+
+1. Launch the game.
+2. Choose **Play Game** from the main menu.
+3. Select **Best of 3** or **Best of 5** mode.
+4. Enter your move:
+
+   * 🪨 Rock
+   * 📄 Paper
+   * ✂️ Scissors
+5. Try to beat the computer and track your performance through the statistics and match history.
+
+---
+
+## 📈 Future Improvements
+
+* 🤖 AI difficulty levels
+* 🏅 Leaderboard
+* 🎵 Sound effects
+* 🖥️ Tkinter GUI version
+* 🌐 Online multiplayer mode
+
+---
+
+## 📸 Preview
+
+```text
+=============================
+ ROCK PAPER SCISSORS ULTIMATE
+=============================
+
+1. Play Game
+2. View Statistics
+3. View Match History
+4. Reset Statistics
+5. Exit
+```
+
+---
+
+## 👨‍💻 Author
+
+**Deepak Saini**
+
+If you found this project helpful, consider giving it a ⭐ on GitHub.
